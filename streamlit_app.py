@@ -1,4 +1,7 @@
 # Import python packages
+import snowflake.snowpark._internal.utils  # workaround for Snowpark import bug
+from snowflake.snowpark.functions import col
+
 import streamlit as st
 from snowflake.snowpark.functions import col
 
