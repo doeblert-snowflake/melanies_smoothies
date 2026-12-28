@@ -2,3 +2,4 @@
 snowflake-snowpark-python
 # snowflake-snowpark-python==1.24.0
 streamlit
+requests
